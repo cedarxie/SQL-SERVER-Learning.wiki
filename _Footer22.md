@@ -28,10 +28,10 @@ This doesn’t mean we cannot use it because it’s only not available as an int
 To enable Database Mail, run the following code:
 
  
-sp_configure 'Database Mail XPs', 1;
+'''sp_configure 'Database Mail XPs', 1;
 GO
 RECONFIGURE
-GO
+GO'''
  
 In this case, running the code triggered an error:
 
